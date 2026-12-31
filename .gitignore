@@ -1,4 +1,4 @@
 node_modules/
 dist/
-*.db
-.env
+public/icons/*.png
+*.log
