@@ -1,8 +1,8 @@
 /* Service worker da Caderneta de Vacina do Bebê.
    Estratégia: app shell em cache (cache-first para assets com hash),
    navegação network-first com fallback para o shell em cache (offline). */
-const CACHE = "caderneta-bebe-v1";
-const SHELL = ["/", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png"];
+const CACHE = "caderneta-bebe-v2";
+const SHELL = ["/", "/manifest.webmanifest", "/icons/icon-192.png?v=2", "/icons/icon-512.png?v=2", "/icons/icon-maskable-512.png?v=2"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
