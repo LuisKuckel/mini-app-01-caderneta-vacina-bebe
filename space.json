@@ -1,0 +1,8 @@
+{
+  "description": "Complete baby vaccination record mini app demo with vaccine timeline, next doses, growth records and reminders.",
+  "entry": "client/dist/index.html",
+  "name": "Demo Caderneta Vacina Bebê",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "demo-caderneta-vacina-bebe"
+}
